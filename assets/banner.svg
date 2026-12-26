@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">QuickUptime</title>
+  <desc id="desc">QuickUptime: a small package for pinging URLs on an interval.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071a1a"/><stop offset="55%" stop-color="#0c3b3b"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="100%" stop-color="#93c5fd"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <g opacity="0.42" filter="url(#blur)"><circle cx="900" cy="40" r="85" fill="#2dd4bf"/><circle cx="1070" cy="280" r="100" fill="#93c5fd"/></g>
+  <g transform="translate(64 52)">
+    <rect width="160" height="30" rx="15" fill="#99f6e4" fill-opacity="0.12" stroke="#99f6e4" stroke-opacity="0.35"/>
+    <circle cx="17" cy="15" r="5" fill="#2dd4bf"/>
+    <text x="30" y="20" fill="#ccfbf1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">UPTIME PACKAGE</text>
+    <text x="0" y="113" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="66" font-weight="750" letter-spacing="-2">QuickUptime</text>
+    <text x="2" y="164" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24">A small package for pinging URLs on an interval.</text>
+  </g>
+  <g transform="translate(786 58)">
+    <rect width="350" height="204" rx="22" fill="#061318" fill-opacity="0.82" stroke="#94a3b8" stroke-opacity="0.3"/>
+    <circle cx="28" cy="30" r="8" fill="#86efac"/>
+    <text x="46" y="35" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">uptime monitor</text>
+    <g transform="translate(24 58)">
+      <rect width="302" height="30" rx="9" fill="#0f172a"/><text x="14" y="20" fill="#86efac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">example.com  200</text>
+    </g>
+    <g transform="translate(24 96)">
+      <rect width="302" height="30" rx="9" fill="#0f172a"/><text x="14" y="20" fill="#86efac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">status.site   200</text>
+    </g>
+    <path d="M24 151 H62 L74 136 L88 168 L102 151 H142 L154 139 L168 163 L182 151 H332" fill="none" stroke="url(#p)" stroke-width="3" stroke-linejoin="round"/>
+    <text x="24" y="190" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">node-fetch · got · wumpfetch · axios · superagent</text>
+  </g>
+</svg>

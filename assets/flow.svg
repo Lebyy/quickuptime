@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220" role="img" aria-labelledby="title desc">
+  <title id="title">QuickUptime flow</title>
+  <desc id="desc">Your app calls the QuickUptime Client, which stores URLs and intervals in quickuptime.json, runs an interval loop, and requests target URLs through the selected HTTP client.</desc>
+  <rect width="1080" height="220" rx="22" fill="#0b1220"/>
+  <rect x="1" y="1" width="1078" height="218" rx="21" fill="none" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <g transform="translate(26 48)"><rect width="184" height="124" rx="18" fill="#111c35" stroke="#2dd4bf" stroke-opacity="0.55"/><text x="16" y="36" fill="#f8fafc" font-size="15" font-weight="700">Your app</text><text x="16" y="66" fill="#cbd5e1" font-size="12">add, remove, start</text><text x="16" y="88" fill="#94a3b8" font-size="11">unique IDs optional</text></g>
+    <path d="M214 110 H234" stroke="#2dd4bf" stroke-width="2.5"/><path d="M228 103 L234 110 L228 117" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+    <g transform="translate(234 48)"><rect width="190" height="124" rx="18" fill="#111c35" stroke="#2dd4bf" stroke-opacity="0.55"/><text x="16" y="36" fill="#f8fafc" font-size="15" font-weight="700">QuickUptime Client</text><text x="16" y="66" fill="#cbd5e1" font-size="12">httpclient option</text><text x="16" y="88" fill="#94a3b8" font-size="11">setinterval</text></g>
+    <path d="M428 110 H448" stroke="#2dd4bf" stroke-width="2.5"/><path d="M442 103 L448 110 L442 117" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+    <g transform="translate(448 48)"><rect width="184" height="124" rx="18" fill="#111c35" stroke="#2dd4bf" stroke-opacity="0.55"/><text x="16" y="36" fill="#f8fafc" font-size="15" font-weight="700">URL store</text><text x="16" y="66" fill="#cbd5e1" font-size="12">quickuptime.json</text><text x="16" y="88" fill="#94a3b8" font-size="11">URLs + intervals</text></g>
+    <path d="M636 110 H656" stroke="#2dd4bf" stroke-width="2.5"/><path d="M650 103 L656 110 L650 117" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+    <g transform="translate(656 48)"><rect width="180" height="124" rx="18" fill="#111c35" stroke="#2dd4bf" stroke-opacity="0.55"/><text x="16" y="36" fill="#f8fafc" font-size="15" font-weight="700">Interval loop</text><text x="16" y="66" fill="#cbd5e1" font-size="12">set-interval</text><text x="16" y="88" fill="#94a3b8" font-size="11">default 60000 ms</text></g>
+    <path d="M840 110 H860" stroke="#2dd4bf" stroke-width="2.5"/><path d="M854 103 L860 110 L854 117" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+    <g transform="translate(860 48)"><rect width="190" height="124" rx="18" fill="#111c35" stroke="#93c5fd" stroke-opacity="0.6"/><text x="16" y="36" fill="#f8fafc" font-size="15" font-weight="700">Target URL</text><text x="16" y="66" fill="#cbd5e1" font-size="12">GET request</text><text x="16" y="88" fill="#94a3b8" font-size="11">selected HTTP client</text></g>
+  </g>
+</svg>
